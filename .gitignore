@@ -1,0 +1,20 @@
+# ── Secrets / device credentials ──────────────────────────────────────────
+# Tuya Cloud API key + secret
+tinytuya.json
+# Per-device local keys, IPs, ids
+devices.json
+# Network scan cache (may contain device ids/ips)
+snapshot.json
+
+# Local bridge config (interfaces, device addresses) — usually machine-specific
+settings.json
+
+.claude
+CLAUDE.md
+
+# ── Python ────────────────────────────────────────────────────────────────
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
